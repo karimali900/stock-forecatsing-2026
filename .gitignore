@@ -1,0 +1,13 @@
+# Ignore DuckDB database and temp files
+*.duckdb
+*.duckdb.wal
+*.tmp/
+
+# Ignore large generated data files
+*.csv
+!features.csv  # (Optional: keep if you want to share your base features)
+
+# Python environment and cache
+__pycache__/
+*.pyc
+.venv/
